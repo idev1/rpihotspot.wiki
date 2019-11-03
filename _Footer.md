@@ -1,1 +1,0 @@
-Pankaj Shelare 2019 (c) [MIT License](https://opensource.org/licenses/MIT)
